@@ -2,7 +2,7 @@
 
 **Live Application**
 
-https://your-streamlit-app-link-here
+https://fetal-health-classifier-ck9d9slqswyhhtv6vejsn7.streamlit.app/
 
 Use the link above to interact with the application and predict fetal health status in real-time using CTG (Cardiotocography) measurements.
 
